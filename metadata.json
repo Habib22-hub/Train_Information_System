@@ -1,0 +1,6 @@
+{
+  "name": "RailPedia - Railway Encyclopedia & Train Information System",
+  "description": "Comprehensive full-stack railway encyclopedia covering locomotives, passenger coaches, freight wagons, train types, technical specifications, comparisons, and an admin management portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
